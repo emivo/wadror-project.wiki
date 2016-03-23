@@ -2,3 +2,4 @@
 |---|---|---|
 |15.3.|projektin luonti| 1 tunti|
 |17.3.|mallien luontia| 2 tuntia|
+|23.3.|Heroku instassi luotu sekä ostoskori/tilaus|4 tuntia|
