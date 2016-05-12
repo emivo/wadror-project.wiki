@@ -9,3 +9,4 @@
 |26.4.| datamalli laitettu dokumentaation sekä pientä korjailua toimintaan | 2 tuntia|
 |27.4.| Speccejä ja toiminnallisuutta | 2 tuntia|
 |12.5.| bugeja fiksattu ja toiminnallisuutta parannettu |4 tuntia|
+|12.5. myöhemmin| Uudet bugit fiksattu |2 tuntia|
