@@ -11,3 +11,4 @@
 |12.5.| bugeja fiksattu ja toiminnallisuutta parannettu |4 tuntia|
 |12.5. myöhemmin| Uudet bugit fiksattu |2 tuntia|
 |13.5.| Testausta ja sen myötä korjausta| 5 tuntia|
+|14.5.| Testejä| 1.5 tuntia |
